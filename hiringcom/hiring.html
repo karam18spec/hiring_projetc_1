@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="hire.css">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+</head>
+<body class="hu">
+    <div class="prime">
+      
+        <div class="prime1"><pre class="p1">Ways to 
+stremline Your</pre>
+        
+        <pre class="p2">Hiring 
+Process</pre>
+ <button  onclick="light()"   class="special1"><i class="ri-moon-line"></i></button>
+        <button onclick="dark()"    class="special2"><i class="ri-moon-fill"></i></button></div>
+   
+        <div class="prime2">
+            <div class="prime21"></div>
+        </div>
+    </div>
+    <script>
+        function dark(){
+            let a = (document.querySelector("body").style)
+            a.backgroundColor="black"
+            let b = (document.querySelector(".prime1").style)
+              b.backgroundColor="black";
+              let c =(document.querySelector(".p1").style)
+              c.color="white";
+                let d = (document.querySelector(".prime2").style)
+              d.backgroundColor="black";
+        }
+        function light(){
+             let a = (document.querySelector("body").style)
+            a.backgroundColor="#CFECFE"
+            let b = (document.querySelector(".prime1").style)
+              b.backgroundColor="#CFECFE";
+              let c =(document.querySelector(".p1").style)
+              c.color="black";
+                let d = (document.querySelector(".prime2").style)
+              d.backgroundColor="#CFECFE";
+
+        }
+    </script>
+</body>
+</html>
